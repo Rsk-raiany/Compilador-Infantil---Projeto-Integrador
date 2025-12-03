@@ -1,0 +1,16 @@
+AULA 5 — Laços de Repetição
+
+O laço for repete algo várias vezes.
+
+Exemplo:
+for i in range(1, 6):
+    print(i)
+
+Laço while:
+contador = 0
+while contador < 5:
+    print("Oi!")
+    contador += 1
+
+Atividade:
+Crie um programa que conte de 0 a 20 usando um laço.

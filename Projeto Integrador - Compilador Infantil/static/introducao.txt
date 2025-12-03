@@ -1,0 +1,15 @@
+Olá, programador(a)!
+
+Bem vindo ao mundo do Python!
+
+A tecnologia faz parte do nosso dia a dia e aprender programação pode ser divertido, simples e cheio de descobertas!
+Pensando nisso, criamos este compilador educacional para ajudar iniciantes e crianças a darem seus primeiros passos no mundo da programação.
+
+Aqui, você vai aprender Python escrevendo código de verdade, recebendo explicações claras, exemplos e um retorno amigável sempre que precisar ajustar algo.
+Quanto mais você pratica, mais aprende e evolui!
+
+Não tenha medo de errar: errar faz parte do aprendizado!
+
+Explore, experimente e divirta-se programando.
+
+Vamos começar essa aventura?

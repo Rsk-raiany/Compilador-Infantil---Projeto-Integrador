@@ -1,0 +1,25 @@
+AULA 3 — Operadores Matemáticos
+
+Python funciona como uma calculadora.
+
+Adição:
+a = 5 + 3
+
+Subtração:
+b = 10 - 4
+
+Multiplicação:
+c = 7 * 2
+
+Divisão:
+d = 8 / 2
+
+Potência:
+quadrado = 5 ** 2
+
+Módulo (resto da divisão):
+resto = 10 % 3
+
+Atividade:
+Peça dois números e mostre:
+a soma, subtração, multiplicação e divisão.

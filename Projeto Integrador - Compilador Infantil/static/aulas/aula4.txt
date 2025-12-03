@@ -1,0 +1,27 @@
+AULA 4 — Estruturas Condicionais (if, elif, else)
+
+As condições fazem o programa tomar decisões.
+
+Exemplo:
+idade = int(input("Qual sua idade? "))
+
+if idade >= 18:
+    print("Você é maior de idade.")
+else:
+    print("Você é menor de idade.")
+
+Múltiplas condições:
+nota = float(input("Nota: "))
+
+if nota >= 9:
+    print("Excelente!")
+elif nota >= 7:
+    print("Boa!")
+else:
+    print("Pode melhorar.")
+
+Atividade:
+Peça a temperatura e exiba:
+Calor se > 30
+Frio se < 15
+Agradável caso contrário

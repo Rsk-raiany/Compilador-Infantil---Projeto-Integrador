@@ -1,0 +1,19 @@
+AULA 6 — Listas
+
+Listas guardam vários valores.
+
+Exemplo:
+frutas = ["maçã", "banana", "uva"]
+
+Acessando:
+print(frutas[0])
+
+Adicionando:
+frutas.append("laranja")
+
+Mostrando tudo:
+for f in frutas:
+    print(f)
+
+Atividade:
+Crie uma lista com 5 nomes e imprima cada um.

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Compilador Python Infantil — Neon</title>
+  <link rel="stylesheet" href="{{ url_for('custom_static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="{{ url_for('custom_static', filename='images/pythonlogo.png') }}" alt="logo" class="logo">
+      <h1>Compilador Python</h1>
+    </div>
+
+    <nav class="nav">
+      <button class="tab active" data-target="intro">Introdução</button>
+      <button class="tab" data-target="instrucoes">História</button>
+      <button class="tab" data-target="dicas">Dicas</button>
+      <button class="tab" data-target="lessons">Aulas</button>
+      <button class="tab" data-target="exercises">Exercícios</button>
+      <button class="tab" data-target="compiler">Compilador</button>
+      <button id="conquistasBtn" class="mini">Conquistas</button>
+    </nav>
+
+  </header>
+
+  <main>
+    <section id="intro" class="content show">
+      <h2>Bem-vindo!</h2>
+      <div id="conteudoIntroducao">Carregando...</div>
+      <div class="status neon">
+        <div>Nível: <span id="levelLabel">—</span></div>
+        <div>XP: <span id="xpLabel">—</span></div>
+      </div>
+    </section>
+
+    <section id="instrucoes" class="content">
+      <h2>História do Python</h2>
+      <p>
+➡️  A linguagem Python foi criada em 1989, quando Guido van Rossum, na Holanda, decidiu criar uma linguagem que fosse
+    diferente do que existia até então: algo simples de ler, agradável de escrever e poderoso o suficiente
+    para resolver problemas reais. Ele começou o projeto durante o recesso de fim de ano — como quem decide
+    transformar uma boa ideia em algo concreto, sem pretensão de virar um fenômeno mundial.
+  </p>
+
+  <p>
+➡️  O nome “Python” não veio de nenhuma cobra exótica, mas de um grupo de comédia britânico,
+    <em>Monty Python</em>, famoso pelo humor inteligente e imprevisível. Guido queria que a linguagem tivesse
+    essa mesma leveza: prática, direta e sem complicações desnecessárias.
+  </p>
+
+  <p>
+➡️  Com o tempo, a comunidade cresceu e Python ganhou espaço em praticamente todas as áreas da tecnologia:
+    inteligência artificial, ciência de dados, automação, desenvolvimento web, análise de dados, segurança
+    digital e até exploração espacial. Parte desse sucesso vem da filosofia central da linguagem: escrever
+    código que faça sentido, que seja claro e que convide você a continuar aprendendo.
+  </p>
+
+  <p>
+➡️  E é por isso que, mesmo décadas depois, Python mantém sua essência: uma linguagem acessível,
+    acolhedora para iniciantes e extremamente útil para profissionais. Um equilíbrio raro — e exatamente o
+    que a torna tão especial.
+  </p>
+ 
+    </section>
+
+      <section id="dicas" class="content">
+    <h2>Dicas para iniciantes</h2>
+
+    <!-- DICA 1 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Comece pequeno</div>
+        <p>Você não precisa entender tudo de uma vez. Teste códigos simples, veja o que acontece, erre sem medo. Programar é prática.</p>
+
+        <div class="activity-code">
+
+        </div>
+          <br></br>
+    </div>
+
+    <!-- DICA 2 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Use print() para explorar</div>
+        <p>Quando estiver perdido, use <code>print()</code> para descobrir o valor das variáveis e acompanhar o que o código está fazendo.</p>
+
+        <div class="activity-code">
+        x = 10
+        y = 3
+        print("x vale:", x)
+        print("y vale:", y)
+        print("Soma =", x + y)
+        </div>
+        <br></br>
+    </div>
+
+    <!-- DICA 3 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Erros são normais</div>
+        <p>Leia as mensagens de erro com calma. Elas ajudam muito e quase sempre dizem exatamente onde está o problema.</p>
+
+        <div class="activity-code">
+        Exemplo de erro comum:
+        print("Olá) - Falta fechar aspas
+        </div>
+        <br></br>
+    </div>
+
+    <!-- DICA 4 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Nomeie bem suas variáveis</div>
+        <p>Escolha nomes que façam sentido. Isso facilita MUITO quando seu código crescer.</p>
+
+        <div class="activity-code">
+        nome = "João"
+        idade = 50
+        print("Nome:", nome)
+        print("Idade:", idade)
+        </div>
+        <br></br>
+    </div>
+
+    <!-- DICA 5 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Uma linha por ideia</div>
+        <p>Código limpo é mais importante do que código “avançado”. Não tente fazer tudo em uma linha só.</p>
+
+        <div class="activity-code">
+        Não recomendado:
+        resultado = (10 * 3) / 2 + 5 - 1
+        <br></br>
+        Melhor:
+        a = 10 * 3
+        b = a / 2 
+        resultado = b + 5 - 1
+        print(resultado)
+        </div>
+        <br></br>
+    </div>
+
+    <!-- DICA 6 -->
+    <div class="activity-box">
+        <div class="activity-title">⭐ Use comentários</div>
+        <p>Comentários ajudam você a lembrar o que seu código faz, mesmo depois de semanas.</p>
+
+        <div class="activity-code">
+        # Calcula a área de um retângulo
+        largura = 5
+        altura = 7
+        area = largura * altura
+        print(area)
+        </div>
+        <br></br>
+    </div>
+    </section>
+
+    <section id="lessons" class="content">
+    <h2>Aulas</h2>
+      <div id="lessonsList" class="lesson-grid"></div>
+    </section>
+
+    <section id="exercises" class="content">
+      <h2>Exercícios</h2>
+      <div id="exList"></div>
+    </section>
+
+    <section id="compiler" class="content">
+      <h2>Compilador</h2>
+      <div class="compiler-area">
+        <label for="codigo">Digite seu código Python:</label>
+        <textarea id="codigo" placeholder="Ex: print('Olá, mundo!')"></textarea>
+        <div class="controls">
+          <button id="runButton" class="btn">Executar Código</button>
+          <button id="saveSnippet" class="mini">Salvar</button>
+        </div>
+        <h3>Saída</h3>
+        <pre id="saida">Aqui aparecerá o resultado...</pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="conquistasModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Conquistas</h3>
+      <ul id="achievementsList"></ul>
+
+      <h3 style="margin-top:20px;">Histórico de Inputs</h3>
+      <ul id="inputsList"></ul>
+
+      <button id="clearInputs" class="mini" style="background:#030617;margin-top:10px;"> Limpar histórico</button>
+
+      <button id="closeAch" class="mini">Fechar</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('custom_static', filename='script.js') }}"></script>
+
+<!-- Aula Modal -->
+  <div id="aulaModal" class="modal hidden">
+    <div class="modal-card">
+    <h3 id="aulaTitulo">Aula</h3>
+      <div id="aulaConteudo" class="lesson-content"></div>
+      <button id="closeAula" class="mini" style="margin-top:15px;">Fechar</button>
+    </div>
+  </div>
+  
+</body>
+</html>

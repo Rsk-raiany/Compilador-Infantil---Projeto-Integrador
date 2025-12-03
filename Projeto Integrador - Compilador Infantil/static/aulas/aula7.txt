@@ -1,0 +1,20 @@
+AULA 7 — Funções
+
+Funções são blocos de código reutilizáveis.
+
+Exemplo:
+def saudacao():
+    print("Olá!")
+
+Chamando:
+saudacao()
+
+Função com parâmetros:
+def somar(a, b):
+    return a + b
+
+print(somar(5, 3))
+
+Atividade:
+Crie uma função que peça o nome e diga:
+"Olá, [nome], tudo bem?"

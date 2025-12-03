@@ -1,0 +1,32 @@
+AULA 2 — Variáveis e Tipos de Dados
+
+Variáveis são como "caixinhas" onde guardamos informações.
+
+Exemplo:
+nome = "Ana"
+idade = 12
+altura = 1.55
+
+String (str)
+São textos entre aspas.
+cor = "azul"
+
+Número Inteiro (int)
+São números inteiros.
+pontos = 10
+
+Número Decimal (float)
+São números com ponto.
+nota = 8.5
+
+Booleano (bool)
+Representa valores True ou False.
+ligado = True
+
+Exemplo usando variáveis:
+nome = "Carlos"
+print("Olá,", nome)
+
+Atividade:
+Peça o nome e a idade do usuário e imprima:
+"Olá, [nome]! Você tem [idade] anos."

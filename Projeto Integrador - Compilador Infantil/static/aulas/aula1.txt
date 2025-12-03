@@ -1,0 +1,75 @@
+Programar em Python significa escrever instruções que o computador consegue entender e executar. Python é uma das linguagens mais populares do mundo, usada por iniciantes, estudantes e profissionais. Ela é conhecida por ser simples, clara e parecida com a linguagem humana, o que facilita muito o aprendizado.
+
+Python é usado para: 
+Jogos; 
+Inteligência Artificial; 
+Automação; 
+Sites; 
+Dados; 
+Robótica; 
+Ciência e pesquisas.
+
+É uma linguagem poderosa e, ao mesmo tempo, fácil de começar.
+
+A melhor forma de aprender Python é praticar, escrever códigos, testar ideias e experimentar. Mesmo os melhores programadores começaram com um simples print("Olá, mundo!").
+
+Programando em Python: Para programar em Python, você escreve comandos chamados código. Cada linha do código é executada de cima para baixo, como se fosse uma receita de bolo.
+
+Um programa pode: 
+Mostrar mensagens na tela; 
+Fazer contas; 
+Guardar informações; 
+Tomar decisões; 
+Repetir ações automaticamente; 
+Interagir com o usuário.
+
+FUNÇÕES:
+
+FUNÇÃO print(): serve para mostrar alguma coisa na tela.
+Exemplo:
+print("Olá, mundo!")
+Isso faz o computador exibir a frase Olá, mundo!.
+
+FUNÇÃO input(): Às vezes queremos que a pessoa responda algo. Para isso usamos input().
+Exemplo:
+nome = input("Qual o seu nome? ")
+print("Olá,", nome)
+O computador pergunta, espera a resposta e depois usa essa resposta no programa.
+
+VARIÁVEIS:
+Variáveis são "caixinhas" que guardam valores.
+Exemplo:
+idade = 15
+cor = "azul"
+Depois, você pode usar essas informações:
+print("Sua idade é:", idade)
+
+CALCULADORA:
+Python funciona como uma calculadora poderosa:
+soma = 5 + 3
+produto = 4 * 2
+divisao = 10 / 2
+
+Você também pode imprimir o resultado:
+print(soma)
+
+ESTRUTURAS CONDICIONAIS:
+Usamos if, elif e else para fazer o programa escolher caminhos diferentes:
+idade = int(input("Qual sua idade? "))
+if idade >= 18:
+    print("Você é maior de idade!")
+else:
+    print("Você é menor de idade.")
+
+LAÇOS:
+
+Usando for:
+for i in range(1, 6):
+    print(i)
+Isso mostra os números de 1 a 5.
+
+Usando while:
+contador = 0
+while contador < 5:
+    print("Oi!")
+    contador += 1
